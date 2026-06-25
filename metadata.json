@@ -1,0 +1,6 @@
+{
+  "name": "Homenagem de Despedida",
+  "description": "Um site de despedida emocionante, elegante e moderno para homenagear uma turma de alunas que concluiu o curso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

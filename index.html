@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nossa Conquista - Homenagem de Despedida 🎓</title>
+    <!-- Favicon placeholder or icon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+  </head>
+  <body class="bg-[#FAF6F0] text-slate-800 font-sans antialiased selection:bg-[#C48F7A] selection:text-white">
+
+    <!-- Header / Navigation -->
+    <header id="header-nav" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-4 px-6 md:px-12 flex justify-between items-center bg-transparent">
+      <a href="#inicio" class="flex items-center gap-2 font-serif text-lg md:text-xl font-bold tracking-tight text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#C48F7A] rounded-md px-2 py-1">
+        <span class="text-[#C48F7A]">✨</span> Classe de 2026
+      </a>
+      
+      <!-- Mobile menu button -->
+      <button id="mobile-menu-btn" class="md:hidden text-slate-900 focus:outline-none p-2 rounded-md hover:bg-slate-100/50 transition-colors" aria-label="Abrir Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+        </svg>
+      </button>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="#inicio" class="text-sm font-medium hover:text-[#C48F7A] transition-colors focus:outline-none focus:ring-2 focus:ring-[#C48F7A] rounded px-1">Início</a>
+        <a href="#jornada" class="text-sm font-medium hover:text-[#C48F7A] transition-colors focus:outline-none focus:ring-2 focus:ring-[#C48F7A] rounded px-1">Nossa Jornada</a>
+        <a href="#professor" class="text-sm font-medium hover:text-[#C48F7A] transition-colors focus:outline-none focus:ring-2 focus:ring-[#C48F7A] rounded px-1">Mensagem</a>
+        <a href="#galeria" class="text-sm font-medium hover:text-[#C48F7A] transition-colors focus:outline-none focus:ring-2 focus:ring-[#C48F7A] rounded px-1">Galeria</a>
+        <a href="#conquistas" class="text-sm font-medium hover:text-[#C48F7A] transition-colors focus:outline-none focus:ring-2 focus:ring-[#C48F7A] rounded px-1">Conquistas</a>
+        <a href="#formandas" class="text-sm font-medium bg-[#C48F7A] text-white px-4 py-2 rounded-full shadow-sm hover:bg-[#b07a65] hover:shadow transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#C48F7A]">Formandas</a>
+      </nav>
+
+      <!-- Mobile Dropdown Menu -->
+      <nav id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-[#FAF6F0]/95 backdrop-blur-md shadow-lg py-6 px-8 flex flex-col gap-4 border-b border-slate-100/80 transition-all duration-300">
+        <a href="#inicio" class="text-base font-medium py-1 border-b border-slate-100 hover:text-[#C48F7A] transition-colors">Início</a>
+        <a href="#jornada" class="text-base font-medium py-1 border-b border-slate-100 hover:text-[#C48F7A] transition-colors">Nossa Jornada</a>
+        <a href="#professor" class="text-base font-medium py-1 border-b border-slate-100 hover:text-[#C48F7A] transition-colors">Mensagem</a>
+        <a href="#galeria" class="text-base font-medium py-1 border-b border-slate-100 hover:text-[#C48F7A] transition-colors">Galeria</a>
+        <a href="#conquistas" class="text-base font-medium py-1 border-b border-slate-100 hover:text-[#C48F7A] transition-colors">Conquistas</a>
+        <a href="#formandas" class="text-base font-medium bg-[#C48F7A] text-white px-4 py-2.5 rounded-full text-center shadow-sm hover:bg-[#b07a65] transition-all">Formandas</a>
+      </nav>
+    </header>
+
+    <main class="overflow-x-hidden">
+
+      <!-- 1. Hero Section -->
+      <section id="inicio" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-gradient-to-b from-[#FAF6F0] via-[#FCFAF7] to-[#FAF6F0]">
+        <!-- Sparkles Canvas Background -->
+        <canvas id="sparkles-canvas" class="absolute inset-0 pointer-events-none z-10"></canvas>
+
+        <!-- Decorative backgrounds -->
+        <div class="absolute top-1/4 left-1/10 w-72 h-72 bg-[#C48F7A]/10 rounded-full blur-3xl -z-10"></div>
+        <div class="absolute bottom-1/4 right-1/10 w-96 h-96 bg-amber-100/20 rounded-full blur-3xl -z-10"></div>
+
+        <div class="relative max-w-4xl mx-auto px-6 text-center z-20 flex flex-col items-center">
+          <div class="animate-fade-in inline-flex items-center gap-2 bg-[#C48F7A]/10 text-[#C48F7A] px-4 py-1.5 rounded-full text-sm font-semibold mb-6 tracking-wide border border-[#C48F7A]/20">
+            <span>🎓</span> FORMATURA 2026
+          </div>
+          
+          <h1 class="animate-fade-in-up font-serif text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight text-slate-950 mb-6 leading-tight">
+            A Jornada de Vocês <br>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#C48F7A] via-[#D4AF37] to-[#C48F7A] bg-size-200 animate-gradient-shift">
+              Apenas Começou
+            </span>
+          </h1>
+
+          <p class="animate-fade-in-up delay-100 max-w-2xl text-slate-600 text-lg sm:text-xl font-light leading-relaxed mb-10">
+            Uma homenagem calorosa à turma de alunas que transformou desafios em conquistas, colorindo as telas com códigos, criatividade e união inabalável. Parabéns pela conclusão desta etapa!
+          </p>
+
+          <div class="mb-4 animate-fade-in-up delay-200 flex flex-col sm:flex-row gap-4 items-center">
+            <a href="#jornada" class="w-full sm:w-auto px-8 py-4 bg-[#C48F7A] hover:bg-[#b07a65] text-white rounded-full font-medium shadow-lg hover:shadow-xl transition-all hover:-translate-y-0.5 text-center flex items-center justify-center gap-2 group">
+              Nossa Jornada 
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+            <a href="#formandas" class="w-full sm:w-auto px-8 py-4 bg-white hover:bg-slate-50 text-slate-800 rounded-full font-medium border border-slate-200 shadow-sm transition-all hover:-translate-y-0.5 text-center flex items-center justify-center gap-1.5">
+              <span>✨</span> Ver Formandas
+            </a>
+          </div>
+
+          <!-- Decorative Scroll Arrow -->
+          <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce hidden sm:block">
+            <a href="#jornada" class="text-slate-400 hover:text-[#C48F7A] transition-colors" aria-label="Rolar para baixo">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Nossa Jornada Section -->
+      <section id="jornada" class="py-24 px-6 md:px-12 bg-white relative">
+        <div class="max-w-5xl mx-auto">
+          
+          <div class="text-center max-w-xl mx-auto mb-20 scroll-trigger">
+            <h2 class="font-serif text-3xl md:text-5xl font-bold tracking-tight text-slate-950 mb-4">Nossa Jornada</h2>
+            <div class="w-16 h-1 bg-[#C48F7A] mx-auto mb-6 rounded-full"></div>
+            <p class="text-slate-600 font-light leading-relaxed">
+              Recordar é viver cada passo, cada linha de código, as risadas compartilhadas e os obstáculos superados juntos ao longo do curso.
+            </p>
+          </div>
+
+          <!-- Timeline Grid container -->
+          <div class="relative">
+            <!-- Vertical centerline (hidden on mobile, centered on desktop) -->
+            <div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-[#FAF6F0] via-[#C48F7A]/40 to-[#FAF6F0] transform -translate-x-1/2"></div>
+
+            <!-- Milestone 1 -->
+            <div class="relative flex flex-col md:flex-row md:justify-between items-start md:items-center mb-16 md:mb-24 scroll-trigger">
+              <!-- Timeline circle node -->
+              <div class="absolute left-4 md:left-1/2 w-10 h-10 rounded-full bg-[#FAF6F0] border-4 border-[#C48F7A] shadow transform -translate-x-1/2 z-10 flex items-center justify-center">
+                <span class="text-[#C48F7A] font-bold text-xs">01</span>
+              </div>
+              
+              <!-- Content left for desktop, moves right on mobile -->
+              <div class="w-full md:w-[45%] pl-12 md:pl-0 md:text-right">
+                <div class="bg-[#FAF6F0]/50 p-6 md:p-8 rounded-2xl border border-slate-100 hover:shadow-md transition-shadow">
+                  <div class="inline-flex items-center justify-center p-3 bg-amber-50 text-amber-600 rounded-xl mb-4">
+                    <!-- Icon: Launch/Rocket -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                    </svg>
+                  </div>
+                  <h3 class="font-serif text-xl md:text-2xl font-bold text-slate-900 mb-2">O Primeiro Passo</h3>
+                  <p class="text-sm text-[#C48F7A] font-semibold mb-3">Mês 01 • O Começo de Tudo</p>
+                  <p class="text-slate-600 text-sm leading-relaxed">
+                    A curiosidade misturada com o frio na barriga. O primeiro contato com novos conceitos, o primeiro "Hello World", a montagem do ambiente de estudos e as apresentações iniciais. Ali nascia um laço especial de companheirismo.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Empty matching column on desktop -->
+              <div class="hidden md:block w-[45%]"></div>
+            </div>
+
+            <!-- Milestone 2 -->
+            <div class="relative flex flex-col md:flex-row md:justify-between items-start md:items-center mb-16 md:mb-24 scroll-trigger">
+              <!-- Timeline circle node -->
+              <div class="absolute left-4 md:left-1/2 w-10 h-10 rounded-full bg-[#FAF6F0] border-4 border-[#C48F7A] shadow transform -translate-x-1/2 z-10 flex items-center justify-center">
+                <span class="text-[#C48F7A] font-bold text-xs">02</span>
+              </div>
+
+              <!-- Empty column on left for desktop -->
+              <div class="hidden md:block w-[45%]"></div>
+              
+              <!-- Content right -->
+              <div class="w-full md:w-[45%] pl-12 md:pl-0">
+                <div class="bg-[#FAF6F0]/50 p-6 md:p-8 rounded-2xl border border-slate-100 hover:shadow-md transition-shadow">
+                  <div class="inline-flex items-center justify-center p-3 bg-rose-50 text-rose-600 rounded-xl mb-4">
+                    <!-- Icon: Code/Challenges -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                    </svg>
+                  </div>
+                  <h3 class="font-serif text-xl md:text-2xl font-bold text-slate-900 mb-2">Superando Desafios</h3>
+                  <p class="text-sm text-[#C48F7A] font-semibold mb-3">Mês 02 e 03 • Lógica & Persistência</p>
+                  <p class="text-slate-600 text-sm leading-relaxed">
+                    Bugs, noites em claro e as primeiras lógicas complexas. Momentos em que parecia difícil, mas as chamadas de vídeo, as ajudas mútuas nos grupos e o apoio constante do professor mostraram que desistir nunca foi uma opção.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Milestone 3 -->
+            <div class="relative flex flex-col md:flex-row md:justify-between items-start md:items-center mb-16 md:mb-24 scroll-trigger">
+              <!-- Timeline circle node -->
+              <div class="absolute left-4 md:left-1/2 w-10 h-10 rounded-full bg-[#FAF6F0] border-4 border-[#C48F7A] shadow transform -translate-x-1/2 z-10 flex items-center justify-center">
+                <span class="text-[#C48F7A] font-bold text-xs">03</span>
+              </div>
+              
+              <!-- Content left -->
+              <div class="w-full md:w-[45%] pl-12 md:pl-0 md:text-right">
+                <div class="bg-[#FAF6F0]/50 p-6 md:p-8 rounded-2xl border border-slate-100 hover:shadow-md transition-shadow">
+                  <div class="inline-flex items-center justify-center p-3 bg-indigo-50 text-indigo-600 rounded-xl mb-4">
+                    <!-- Icon: Sparkles/Projects -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                    </svg>
+                  </div>
+                  <h3 class="font-serif text-xl md:text-2xl font-bold text-slate-900 mb-2">Projetos & Criatividade</h3>
+                  <p class="text-sm text-[#C48F7A] font-semibold mb-3">Mês 04 • Criando Soluções Reais</p>
+                  <p class="text-slate-600 text-sm leading-relaxed">
+                    Projetos integradores em grupo. O poder de ver as ideias saindo do papel e se transformando em soluções práticas e funcionais. Nessa fase, cada aluna descobriu seu papel essencial de liderança, criatividade e domínio técnico.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Empty matching column on desktop -->
+              <div class="hidden md:block w-[45%]"></div>
+            </div>
+
+            <!-- Milestone 4 -->
+            <div class="relative flex flex-col md:flex-row md:justify-between items-start md:items-center scroll-trigger">
+              <!-- Timeline circle node -->
+              <div class="absolute left-4 md:left-1/2 w-10 h-10 rounded-full bg-[#FAF6F0] border-4 border-[#C48F7A] shadow transform -translate-x-1/2 z-10 flex items-center justify-center">
+                <span class="text-[#C48F7A] font-bold text-xs">04</span>
+              </div>
+
+              <!-- Empty column on left for desktop -->
+              <div class="hidden md:block w-[45%]"></div>
+              
+              <!-- Content right -->
+              <div class="w-full md:w-[45%] pl-12 md:pl-0">
+                <div class="bg-[#FAF6F0]/50 p-6 md:p-8 rounded-2xl border border-slate-100 hover:shadow-md transition-shadow">
+                  <div class="inline-flex items-center justify-center p-3 bg-emerald-50 text-emerald-600 rounded-xl mb-4">
+                    <!-- Icon: Trophy/Success -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                    </svg>
+                  </div>
+                  <h3 class="font-serif text-xl md:text-2xl font-bold text-slate-900 mb-2">A Grande Conquista</h3>
+                  <p class="text-sm text-[#C48F7A] font-semibold mb-3">Conclusão • Prontas para Brilhar</p>
+                  <p class="text-slate-600 text-sm leading-relaxed">
+                    A formatura! Olhar para trás e ver a evolução monumental de cada uma é o maior prêmio de todos. Agora, com a mala cheia de habilidades e autoconfiança, é hora de ocupar o mercado e mudar o futuro.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 3. Mensagem do Professor Section -->
+      <section id="professor" class="py-24 px-6 md:px-12 bg-gradient-to-b from-white via-[#FCFAF7] to-[#FAF6F0] relative overflow-hidden">
+        <div class="absolute top-1/2 left-0 -translate-y-1/2 w-64 h-64 bg-amber-50/40 rounded-full blur-3xl -z-10"></div>
+        
+        <div class="max-w-4xl mx-auto">
+          
+          <div class="text-center max-w-xl mx-auto mb-16 scroll-trigger">
+            <h2 class="font-serif text-3xl md:text-5xl font-bold tracking-tight text-slate-950 mb-4">Mensagem do Professor</h2>
+            <div class="w-16 h-1 bg-[#C48F7A] mx-auto mb-6 rounded-full"></div>
+          </div>
+
+          <!-- Elegant letter style box -->
+          <div class="bg-white p-8 md:p-14 rounded-3xl shadow-xl shadow-slate-100 border border-slate-100 relative scroll-trigger">
+            <!-- Styling Accent Leaf/Quote -->
+            <div class="absolute top-8 left-8 text-slate-200 pointer-events-none">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 opacity-30 text-[#C48F7A]" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+              </svg>
+            </div>
+
+            <div class="prose prose-slate max-w-none relative z-10 leading-relaxed font-light text-slate-700 text-base md:text-lg space-y-6">
+              <p>
+                <strong>Minhas queridas formandas,</strong>
+              </p>
+              <p>
+                Olhar para o primeiro dia de aula e ver onde vocês chegaram hoje é uma experiência indescritível. Das dúvidas iniciais e, por vezes, daquela pequena insegurança que tenta nos fazer hesitar. Mas o que vi ao longo de cada aula foi uma transformação completa.
+              </p>
+              <p>
+                Vocês não apenas aprenderam a construir aplicativos e dominar ferramentas digitais; vocês aprenderam a cooperar em um nível de excelência admirável. Quando uma caía, outra estendia a mão. Cada código resolvido no chat, cada "Achei o erro!" exclamado em grupo foi uma vitória de todas vocês.
+              </p>
+              <p>
+                A persistência de vocês perante os momentos complexos provou que a inteligência e a garra caminham juntas. O mercado de tecnologia está pronto para receber o talento, a visão e a sensibilidade técnica de vocês. Continuem aprendendo, errando sem medo e explorando novas possibilidades, porque o mundo precisa de vocês.
+              </p>
+              <p>
+                Levem consigo a certeza de que vocês são capazes de construir soluções incríveis e liderar equipes com empatia e firmeza.
+              </p>
+              <p class="font-serif italic text-slate-900 text-lg md:text-xl font-medium pt-4 text-right">
+                "Não parem até se orgulharem de quem vocês se tornaram. Sucesso absoluto nesta nova caminhada!"
+              </p>
+            </div>
+
+            <!-- Signature and portrait placeholder -->
+            <div class="mt-12 pt-8 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-6">
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-[#C48F7A] to-[#D4AF37] flex items-center justify-center text-white font-serif font-bold shadow">
+                  Prof.
+                </div>
+                <div>
+                  <h4 class="font-serif font-bold text-slate-900">Professor Mentor</h4>
+                  <p class="text-xs text-slate-500">Desenvolvimento, UX/UI & Liderança Técnica</p>
+                </div>
+              </div>
+              
+              <div class="text-center sm:text-right">
+                <!-- Decorative pseudo signature -->
+                <span class="font-serif italic text-2xl text-[#C48F7A] font-semibold tracking-wider block">Prof. Alexandre</span>
+                <span class="text-xs text-slate-400">Com muito carinho e admiração</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 4. Galeria de Fotos Section -->
+      <section id="galeria" class="py-24 px-6 md:px-12 bg-white relative">
+        <div class="max-w-6xl mx-auto">
+          
+          <div class="text-center max-w-xl mx-auto mb-16 scroll-trigger">
+            <h2 class="font-serif text-3xl md:text-5xl font-bold tracking-tight text-slate-950 mb-4">Galeria de Memórias</h2>
+            <div class="w-16 h-1 bg-[#C48F7A] mx-auto mb-6 rounded-full"></div>
+            <p class="text-slate-600 font-light leading-relaxed">
+              Alguns flashes da nossa linda trajetória. Clique nas fotos para ampliá-las e reviver cada detalhe desse momento emocionante.
+            </p>
+          </div>
+
+          <!-- Curated Premium Gallery Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 scroll-trigger">
+            
+            <!-- Photo 1 -->
+            <button class="gallery-item group relative overflow-hidden rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-[#C48F7A]/30 text-left" 
+                    data-image="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1200&auto=format&fit=crop" 
+                    data-caption="A realização de um grande sonho: o dia de celebrar a formatura!"
+                    aria-haspopup="dialog">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-slate-100">
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=800&auto=format&fit=crop" 
+                     alt="Cerimônia de formatura com chapéus de formatura voando" 
+                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                     referrerpolicy="no-referrer">
+              </div>
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <div>
+                  <span class="text-xs text-[#C48F7A] font-bold tracking-widest uppercase block mb-1">Celebração</span>
+                  <h4 class="text-white font-serif font-semibold text-lg">A Conquista Final</h4>
+                </div>
+              </div>
+            </button>
+
+            <!-- Photo 2 -->
+            <button class="gallery-item group relative overflow-hidden rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-[#C48F7A]/30 text-left" 
+                    data-image="https://images.unsplash.com/photo-1573164713988-8695df143605?q=80&w=1200&auto=format&fit=crop" 
+                    data-caption="Focadas, criativas e unidas: programando juntas rumo ao sucesso."
+                    aria-haspopup="dialog">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-slate-100">
+                <img src="https://images.unsplash.com/photo-1573164713988-8695df143605?q=80&w=800&auto=format&fit=crop" 
+                     alt="Mulheres reunidas em torno de um notebook analisando código" 
+                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                     referrerpolicy="no-referrer">
+              </div>
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <div>
+                  <span class="text-xs text-[#C48F7A] font-bold tracking-widest uppercase block mb-1">Mão na Massa</span>
+                  <h4 class="text-white font-serif font-semibold text-lg">Colaboração de Elite</h4>
+                </div>
+              </div>
+            </button>
+
+            <!-- Photo 3 -->
+            <button class="gallery-item group relative overflow-hidden rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-[#C48F7A]/30 text-left" 
+                    data-image="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop" 
+                    data-caption="O aprendizado foi mais divertido porque rimos juntas a cada bug superado!"
+                    aria-haspopup="dialog">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-slate-100">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop" 
+                     alt="Alunas sorridentes estudando juntas" 
+                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                     referrerpolicy="no-referrer">
+              </div>
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <div>
+                  <span class="text-xs text-[#C48F7A] font-bold tracking-widest uppercase block mb-1">União</span>
+                  <h4 class="text-white font-serif font-semibold text-lg">Risas e Aprendizados</h4>
+                </div>
+              </div>
+            </button>
+
+            <!-- Photo 4 -->
+            <button class="gallery-item group relative overflow-hidden rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-[#C48F7A]/30 text-left" 
+                    data-image="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" 
+                    data-caption="Os desafios nos capacitaram para criar interfaces belas e códigos limpos."
+                    aria-haspopup="dialog">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-slate-100">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop" 
+                     alt="Notebook com código cercado de caneca de café e caderno" 
+                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                     referrerpolicy="no-referrer">
+              </div>
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <div>
+                  <span class="text-xs text-[#C48F7A] font-bold tracking-widest uppercase block mb-1">Ambiente</span>
+                  <h4 class="text-white font-serif font-semibold text-lg">Sintonia Técnica</h4>
+                </div>
+              </div>
+            </button>
+
+            <!-- Photo 5 -->
+            <button class="gallery-item group relative overflow-hidden rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-[#C48F7A]/30 text-left" 
+                    data-image="https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=1200&auto=format&fit=crop" 
+                    data-caption="Orgulho em fazer parte do universo de tecnologia com maestria e criatividade."
+                    aria-haspopup="dialog">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-slate-100">
+                <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=800&auto=format&fit=crop" 
+                     alt="Mulheres de tecnologia comemorando ao redor de uma bancada" 
+                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                     referrerpolicy="no-referrer">
+              </div>
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <div>
+                  <span class="text-xs text-[#C48F7A] font-bold tracking-widest uppercase block mb-1">Empoderamento</span>
+                  <h4 class="text-white font-serif font-semibold text-lg">Mulheres na TI</h4>
+                </div>
+              </div>
+            </button>
+
+            <!-- Photo 6 -->
+            <button class="gallery-item group relative overflow-hidden rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-[#C48F7A]/30 text-left" 
+                    data-image="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop" 
+                    data-caption="Trabalho finalizado! O momento do alívio e da satisfação do dever cumprido."
+                    aria-haspopup="dialog">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-slate-100">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop" 
+                     alt="Mulheres comemorando felizes apontando para tela" 
+                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                     referrerpolicy="no-referrer">
+              </div>
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <div>
+                  <span class="text-xs text-[#C48F7A] font-bold tracking-widest uppercase block mb-1">Inovação</span>
+                  <h4 class="text-white font-serif font-semibold text-lg">De Olho no Futuro</h4>
+                </div>
+              </div>
+            </button>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 5. Mural de Conquistas Section -->
+      <section id="conquistas" class="py-24 px-6 md:px-12 bg-[#FAF6F0]/60 relative">
+        <div class="max-w-5xl mx-auto">
+          
+          <div class="text-center max-w-xl mx-auto mb-16 scroll-trigger">
+            <h2 class="font-serif text-3xl md:text-5xl font-bold tracking-tight text-slate-950 mb-4">Mural de Conquistas</h2>
+            <div class="w-16 h-1 bg-[#C48F7A] mx-auto mb-6 rounded-full"></div>
+            <p class="text-slate-600 font-light leading-relaxed">
+              Destaques das incríveis habilidades e atitudes desenvolvidas pelas alunas durante nossa brilhante jornada.
+            </p>
+          </div>
+
+          <!-- Achievements Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 scroll-trigger">
+            
+            <!-- Card 1 -->
+            <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-lg transition-all duration-300 group hover:-translate-y-1">
+              <div class="w-12 h-12 bg-amber-50 text-amber-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-lg font-bold text-slate-900 mb-3">Pensamento Crítico</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Capacidade de analisar problemas de ponta a ponta, discernir prioridades e encontrar as melhores soluções e arquiteturas para construir sistemas robustos e elegantes.
+              </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-lg transition-all duration-300 group hover:-translate-y-1">
+              <div class="w-12 h-12 bg-rose-50 text-rose-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-lg font-bold text-slate-900 mb-3">Resiliência</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Persistência admirável diante de falhas técnicas ou lógicas confusas. Cada obstáculo foi transformado em aprendizado prático e motivação para tentar de formas novas e melhores.
+              </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-lg transition-all duration-300 group hover:-translate-y-1">
+              <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-lg font-bold text-slate-900 mb-3">Colaboração de Verdade</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                A verdadeira magia acontece quando somamos forças. Uma rede de apoio ativa, generosa e inspiradora, onde compartilhar conhecimento era a lei mais bonita entre todas as colegas.
+              </p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-lg transition-all duration-300 group hover:-translate-y-1">
+              <div class="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-lg font-bold text-slate-900 mb-3">Autonomia Técnica</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Ir além do que é ensinado. Saber pesquisar documentações oficiais, ler erros no console e implementar novas ideias com autoconfiança e maestria técnica.
+              </p>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-lg transition-all duration-300 group hover:-translate-y-1">
+              <div class="w-12 h-12 bg-sky-50 text-sky-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-lg font-bold text-slate-900 mb-3">Foco no Usuário</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Desenvolver e pensar soluções sob a perspectiva do usuário, criando interfaces modernas, fáceis de navegar, limpas e com excelente experiência estética e responsiva.
+              </p>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-lg transition-all duration-300 group hover:-translate-y-1">
+              <div class="w-12 h-12 bg-fuchsia-50 text-fuchsia-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-lg font-bold text-slate-900 mb-3">Evolução Contínua</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Entendimento claro de que a tecnologia muda a cada minuto e que o verdadeiro poder reside na disposição diária de aprender, se atualizar e crescer.
+              </p>
+            </div>
+
+          </div>
+
+          <!-- Motivational Banner Inside Achievements -->
+          <div class="mt-16 bg-[#C48F7A] text-white p-8 md:p-12 rounded-3xl shadow-md text-center max-w-4xl mx-auto relative overflow-hidden scroll-trigger">
+            <!-- Background element -->
+            <div class="absolute -right-10 -bottom-10 w-44 h-44 bg-white/10 rounded-full blur-2xl"></div>
+            
+            <span class="text-4xl block mb-4">✨</span>
+            <p class="font-serif italic text-lg md:text-2xl font-light mb-6 leading-relaxed max-w-2xl mx-auto">
+              "A tecnologia nos dá as ferramentas, mas é a paixão e a colaboração de cada uma de vocês que realmente cria o amanhã."
+            </p>
+            <span class="text-xs uppercase tracking-widest font-bold text-amber-200">Vocês estão prontas!</span>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 6. Mural Interativo das Formandas (Magical Name Wall & Confetti) -->
+      <section id="formandas" class="py-24 px-6 md:px-12 bg-white relative">
+        <!-- Confetti Canvas overlay -->
+        <canvas id="confetti-canvas" class="absolute inset-0 pointer-events-none z-30"></canvas>
+        
+        <div class="max-w-5xl mx-auto relative z-10">
+          
+          <div class="text-center max-w-xl mx-auto mb-16 scroll-trigger">
+            <h2 class="font-serif text-3xl md:text-5xl font-bold tracking-tight text-slate-950 mb-4">Mural das Formandas</h2>
+            <div class="w-16 h-1 bg-[#C48F7A] mx-auto mb-6 rounded-full"></div>
+            <p class="text-slate-600 font-light leading-relaxed">
+              Aqui brilha o nome de cada aluna que concluiu essa linda caminhada com maestria. <br>
+              <strong class="text-[#C48F7A]">Clique nos nomes</strong> para celebrar com uma chuva de confetes virtuais! 🎉
+            </p>
+          </div>
+
+          <!-- Interactive constellation names grid -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 max-w-4xl mx-auto scroll-trigger" id="names-wall-container">
+            <!-- Names will be dynamically loaded via script with custom visual styles or loaded from static list in HTML for perfect SEO and SEO readability. Let's list them in HTML so they are beautiful static nodes, then attach handlers -->
+            <button class="name-card group relative p-4 bg-[#FAF6F0] rounded-2xl hover:bg-[#C48F7A] hover:text-white border border-slate-200/60 hover:border-transparent transition-all duration-300 text-center shadow-sm hover:shadow-md cursor-pointer font-serif text-base md:text-lg font-semibold text-slate-800" data-name="Amanda Oliveira">
+              <span class="group-hover:scale-110 transition-transform inline-block">Camila Dias</span>
+              <span class="absolute right-2 top-2 opacity-0 group-hover:opacity-100 transition-opacity text-xs">⭐</span>
+            </button>
+            <button class="name-card group relative p-4 bg-[#FAF6F0] rounded-2xl hover:bg-[#C48F7A] hover:text-white border border-slate-200/60 hover:border-transparent transition-all duration-300 text-center shadow-sm hover:shadow-md cursor-pointer font-serif text-base md:text-lg font-semibold text-slate-800" data-name="Beatriz Costa">
+              <span class="group-hover:scale-110 transition-transform inline-block">Geovana Pereira</span>
+              <span class="absolute right-2 top-2 opacity-0 group-hover:opacity-100 transition-opacity text-xs">🌸</span>
+            </button>
+            <button class="name-card group relative p-4 bg-[#FAF6F0] rounded-2xl hover:bg-[#C48F7A] hover:text-white border border-slate-200/60 hover:border-transparent transition-all duration-300 text-center shadow-sm hover:shadow-md cursor-pointer font-serif text-base md:text-lg font-semibold text-slate-800" data-name="Carolina Santos">
+              <span class="group-hover:scale-110 transition-transform inline-block">Raquel Costa</span>
+              <span class="absolute right-2 top-2 opacity-0 group-hover:opacity-100 transition-opacity text-xs">✨</span>
+            </button>
+            <button class="name-card group relative p-4 bg-[#FAF6F0] rounded-2xl hover:bg-[#C48F7A] hover:text-white border border-slate-200/60 hover:border-transparent transition-all duration-300 text-center shadow-sm hover:shadow-md cursor-pointer font-serif text-base md:text-lg font-semibold text-slate-800" data-name="Daniela Lima">
+              <span class="group-hover:scale-110 transition-transform inline-block">Kailane Araujo</span>
+              <span class="absolute right-2 top-2 opacity-0 group-hover:opacity-100 transition-opacity text-xs">🎓</span>
+            </button>
+            <button class="name-card group relative p-4 bg-[#FAF6F0] rounded-2xl hover:bg-[#C48F7A] hover:text-white border border-slate-200/60 hover:border-transparent transition-all duration-300 text-center shadow-sm hover:shadow-md cursor-pointer font-serif text-base md:text-lg font-semibold text-slate-800" data-name="Eduarda Mendes">
+              <span class="group-hover:scale-110 transition-transform inline-block">Amanda Fajardo</span>
+              <span class="absolute right-2 top-2 opacity-0 group-hover:opacity-100 transition-opacity text-xs">💎</span>
+            </button>
+            <button class="name-card group relative p-4 bg-[#FAF6F0] rounded-2xl hover:bg-[#C48F7A] hover:text-white border border-slate-200/60 hover:border-transparent transition-all duration-300 text-center shadow-sm hover:shadow-md cursor-pointer font-serif text-base md:text-lg font-semibold text-slate-800" data-name="Fernanda Rocha">
+              <span class="group-hover:scale-110 transition-transform inline-block">Isabela Porto</span>
+              <span class="absolute right-2 top-2 opacity-0 group-hover:opacity-100 transition-opacity text-xs">⭐</span>
+            </button>
+            <button class="name-card group relative p-4 bg-[#FAF6F0] rounded-2xl hover:bg-[#C48F7A] hover:text-white border border-slate-200/60 hover:border-transparent transition-all duration-300 text-center shadow-sm hover:shadow-md cursor-pointer font-serif text-base md:text-lg font-semibold text-slate-800" data-name="Gabriela Souza">
+              <span class="group-hover:scale-110 transition-transform inline-block">Débora Lima Bitencur</span>
+              <span class="absolute right-2 top-2 opacity-0 group-hover:opacity-100 transition-opacity text-xs">🚀</span>
+            </button>
+            <button class="name-card group relative p-4 bg-[#FAF6F0] rounded-2xl hover:bg-[#C48F7A] hover:text-white border border-slate-200/60 hover:border-transparent transition-all duration-300 text-center shadow-sm hover:shadow-md cursor-pointer font-serif text-base md:text-lg font-semibold text-slate-800" data-name="Helena Castro">
+              <span class="group-hover:scale-110 transition-transform inline-block">Kelly Vitoria</span>
+              <span class="absolute right-2 top-2 opacity-0 group-hover:opacity-100 transition-opacity text-xs">🌸</span>
+            </button>
+            <button class="name-card group relative p-4 bg-[#FAF6F0] rounded-2xl hover:bg-[#C48F7A] hover:text-white border border-slate-200/60 hover:border-transparent transition-all duration-300 text-center shadow-sm hover:shadow-md cursor-pointer font-serif text-base md:text-lg font-semibold text-slate-800" data-name="Isabela Ramos">
+              <span class="group-hover:scale-110 transition-transform inline-block">Cíntia Santos</span>
+              <span class="absolute right-2 top-2 opacity-0 group-hover:opacity-100 transition-opacity text-xs">✨</span>
+            </button>
+            <button class="name-card group relative p-4 bg-[#FAF6F0] rounded-2xl hover:bg-[#C48F7A] hover:text-white border border-slate-200/60 hover:border-transparent transition-all duration-300 text-center shadow-sm hover:shadow-md cursor-pointer font-serif text-base md:text-lg font-semibold text-slate-800" data-name="Juliana Ferreira">
+              <span class="group-hover:scale-110 transition-transform inline-block">Amanda Leão</span>
+              <span class="absolute right-2 top-2 opacity-0 group-hover:opacity-100 transition-opacity text-xs">🎓</span>
+            </button>
+            <button class="name-card group relative p-4 bg-[#FAF6F0] rounded-2xl hover:bg-[#C48F7A] hover:text-white border border-slate-200/60 hover:border-transparent transition-all duration-300 text-center shadow-sm hover:shadow-md cursor-pointer font-serif text-base md:text-lg font-semibold text-slate-800" data-name="Letícia Alves">
+              <span class="group-hover:scale-110 transition-transform inline-block">Jaqueline</span>
+              <span class="absolute right-2 top-2 opacity-0 group-hover:opacity-100 transition-opacity text-xs">💎</span>
+            </button>
+            <button class="name-card group relative p-4 bg-[#FAF6F0] rounded-2xl hover:bg-[#C48F7A] hover:text-white border border-slate-200/60 hover:border-transparent transition-all duration-300 text-center shadow-sm hover:shadow-md cursor-pointer font-serif text-base md:text-lg font-semibold text-slate-800" data-name="Mariana Gomes">
+              <span class="group-hover:scale-110 transition-transform inline-block">Carlane Gaspar</span>
+              <span class="absolute right-2 top-2 opacity-0 group-hover:opacity-100 transition-opacity text-xs">⭐</span>
+            </button>
+            <button class="name-card group relative p-4 bg-[#FAF6F0] rounded-2xl hover:bg-[#C48F7A] hover:text-white border border-slate-200/60 hover:border-transparent transition-all duration-300 text-center shadow-sm hover:shadow-md cursor-pointer font-serif text-base md:text-lg font-semibold text-slate-800" data-name="Nicole Barbosa">
+              <span class="group-hover:scale-110 transition-transform inline-block">Larissa Reis</span>
+              <span class="absolute right-2 top-2 opacity-0 group-hover:opacity-100 transition-opacity text-xs">🚀</span>
+            </button>
+            <button class="name-card group relative p-4 bg-[#FAF6F0] rounded-2xl hover:bg-[#C48F7A] hover:text-white border border-slate-200/60 hover:border-transparent transition-all duration-300 text-center shadow-sm hover:shadow-md cursor-pointer font-serif text-base md:text-lg font-semibold text-slate-800" data-name="Rafaela Cruz">
+              <span class="group-hover:scale-110 transition-transform inline-block">Erika</span>
+              <span class="absolute right-2 top-2 opacity-0 group-hover:opacity-100 transition-opacity text-xs">🌸</span>
+            </button>
+            <button class="name-card group relative p-4 bg-[#FAF6F0] rounded-2xl hover:bg-[#C48F7A] hover:text-white border border-slate-200/60 hover:border-transparent transition-all duration-300 text-center shadow-sm hover:shadow-md cursor-pointer font-serif text-base md:text-lg font-semibold text-slate-800" data-name="Sophia Silva">
+              <span class="group-hover:scale-110 transition-transform inline-block">Camila Abreu</span>
+              <span class="absolute right-2 top-2 opacity-0 group-hover:opacity-100 transition-opacity text-xs">✨</span>
+            </button>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 7. Mensagem Final / Despedida (Footer) -->
+      <section id="despedida" class="relative py-28 px-6 md:px-12 bg-slate-950 text-white overflow-hidden text-center">
+        <!-- Abstract gradient overlay -->
+        <div class="absolute inset-0 bg-gradient-to-b from-[#121b24] via-slate-950 to-slate-950 -z-10"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-[#C48F7A]/20 rounded-full blur-3xl -z-10"></div>
+
+        <div class="max-w-3xl mx-auto flex flex-col items-center relative z-10">
+          <span class="text-4xl md:text-5xl mb-6 animate-pulse">✨🎓✨</span>
+          
+          <h2 class="font-serif text-3xl md:text-5xl font-bold tracking-tight mb-6 leading-tight">
+            Não é um adeus, é um <br>
+            <span class="text-[#C48F7A]">"até logo" e muito sucesso!</span>
+          </h2>
+
+          <p class="text-slate-300 text-base md:text-lg font-light leading-relaxed mb-12 max-w-xl">
+            Este curso se encerra, mas o conhecimento, as amizades e a rede de colaboração que vocês construíram juntas ficará para sempre. Vão em frente com coragem, ocupem seus espaços e brilhem intensamente no mercado de tecnologia!
+          </p>
+
+          <!-- Smooth back-to-top custom button -->
+          <button id="back-to-top" class="px-6 py-3 rounded-full border border-slate-800 hover:border-slate-700 bg-slate-900/50 hover:bg-slate-900 text-xs tracking-widest uppercase font-semibold text-slate-300 hover:text-white transition-all flex items-center gap-2 cursor-pointer">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+            </svg>
+            Voltar ao Início
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer Credit bar -->
+    <footer class="bg-slate-950 border-t border-slate-900 py-8 px-6 md:px-12 text-center text-slate-500 text-xs">
+      <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+        <p>&copy; 2026 Classe de Alunas • Todos os direitos reservados. Feito com ❤️ e admiração.</p>
+        <p class="flex items-center gap-1.5 justify-center">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span> 
+          Concluído com Honras de TI
+        </p>
+      </div>
+    </footer>
+
+
+    <!-- LIGHTBOX / PHOTO ZOOM MODAL (Vanilla JS Controlled) -->
+    <div id="lightbox" class="fixed inset-0 z-50 hidden bg-slate-950/95 backdrop-blur-md flex flex-col justify-center items-center p-4 transition-all duration-300 opacity-0" role="dialog" aria-modal="true" aria-label="Visualizador de Fotos">
+      <!-- Close button -->
+      <button id="lightbox-close" class="absolute top-6 right-6 text-slate-400 hover:text-white focus:outline-none focus:ring-2 focus:ring-white/50 rounded-full p-2 transition-colors cursor-pointer" aria-label="Fechar visualizador">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <!-- Zoomed Image Container -->
+      <div class="relative max-w-4xl max-h-[80vh] w-full flex justify-center items-center">
+        <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[75vh] rounded-2xl object-contain shadow-2xl scale-95 transition-transform duration-300" referrerpolicy="no-referrer">
+      </div>
+
+      <!-- Caption bottom -->
+      <div class="mt-6 max-w-xl text-center">
+        <p id="lightbox-caption" class="text-slate-200 text-sm md:text-base font-light tracking-wide leading-relaxed"></p>
+      </div>
+    </div>
+
+    <!-- Inject the main script directly with vite loader -->
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
